@@ -1,0 +1,13 @@
+{
+  "name": "dumpling-name-generator",
+  "version": "1.0.0",
+  "description": "A creative name generator for dumpling restaurants",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": ["dumpling", "restaurant", "name", "generator"],
+  "author": "",
+  "license": "MIT"
+}
